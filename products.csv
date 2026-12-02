@@ -1,0 +1,25 @@
+product_id,product_name,category,list_price,unit_cost
+P001,Corrugated Box 40x30,Packaging,71.72,55.36
+P002,Stretch Film Roll,Packaging,131.86,87.52
+P003,Bubble Wrap 50m,Packaging,125.37,94.31
+P004,Packing Tape Carton,Packaging,84.47,62.98
+P005,Void Fill Paper,Packaging,53.49,40.17
+P006,Edge Protectors,Packaging,99.45,76.31
+P007,Euro Pallet Standard,Pallets & Handling,288.0,202.5
+P008,Plastic Pallet Heavy,Pallets & Handling,125.07,86.73
+P009,Pallet Jack Manual,Pallets & Handling,299.02,220.42
+P010,Hand Truck 300kg,Pallets & Handling,252.44,175.16
+P011,Strapping Kit,Pallets & Handling,309.18,242.53
+P012,Pallet Collar,Pallets & Handling,372.78,255.72
+P013,Hi-Vis Vest Pack,Safety Equipment,193.77,139.39
+P014,Safety Gloves Case,Safety Equipment,147.03,100.05
+P015,Hard Hat Box,Safety Equipment,150.53,112.37
+P016,Safety Boots Case,Safety Equipment,243.43,172.3
+P017,First Aid Cabinet,Safety Equipment,246.39,191.2
+P018,Floor Marking Tape,Safety Equipment,79.16,53.17
+P019,Insulated Shipper Large,Cold Chain,877.53,682.48
+P020,Gel Ice Packs Case,Cold Chain,391.47,284.65
+P021,Temperature Logger,Cold Chain,794.17,534.9
+P022,Cold Room Curtain,Cold Chain,435.84,344.23
+P023,Thermal Pallet Cover,Cold Chain,477.15,333.91
+P024,Dry Ice Container,Cold Chain,802.87,602.72

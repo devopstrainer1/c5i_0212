@@ -1,0 +1,61 @@
+customer_id,customer_name,region,segment,onboarded_date
+C001,Falcon Supply,North East,Enterprise,2020-02-26
+C002,Cobalt Retail,South,Mid-Market,2021-11-03
+C003,Alder Mart,South,Mid-Market,2021-04-03
+C004,Lakeside Wholesale,North West,Mid-Market,2019-03-11
+C005,Lakeside Mart,South,SMB,2022-04-24
+C006,Alder Wholesale,Central,Mid-Market,2022-07-14
+C007,Bluepeak Foods,South,Enterprise,2020-04-19
+C008,Willow Foods,North West,Mid-Market,2022-03-22
+C009,Harbor Foods,Central,Mid-Market,2022-07-06
+C010,Ashgrove Supply,North East,SMB,2021-10-03
+C011,Silverline Pharma,North West,Mid-Market,2023-06-11
+C012,Crescent Logistics,South,Mid-Market,2021-06-11
+C013,Ashgrove Trading,South,Mid-Market,2019-12-13
+C014,Redfern Foods,Central,Enterprise,2022-07-08
+C015,Cobalt Trading,Central,SMB,2020-11-20
+C016,Stonebridge Trading,North East,Mid-Market,2020-10-06
+C017,Alder Pharma,Central,Mid-Market,2022-12-19
+C018,Riverton Supply,Central,Enterprise,2019-10-04
+C019,Willow Wholesale,North East,SMB,2020-07-23
+C020,Harbor Pharma,North East,SMB,2023-11-11
+C021,Lakeside Logistics,North East,SMB,2022-11-29
+C022,Crescent Foods,North East,Enterprise,2022-12-28
+C023,Maple Pharma,North West,Mid-Market,2020-10-19
+C024,Summit Trading,North West,Mid-Market,2021-08-14
+C025,Meridian Mart,North East,Mid-Market,2019-05-30
+C026,Crescent Supply,South,SMB,2020-07-15
+C027,Crescent Retail,North East,SMB,2020-03-08
+C028,Crescent Trading,North East,SMB,2019-02-08
+C029,Alder Foods,North East,Enterprise,2020-02-12
+C030,Granite Logistics,North West,Mid-Market,2021-07-17
+C031,Redfern Trading,North West,Enterprise,2021-02-18
+C032,Granite Mart,North West,SMB,2023-04-08
+C033,Ironwood Supply,Central,Mid-Market,2023-08-07
+C034,Lakeside Supply,North West,SMB,2021-12-26
+C035,Stonebridge Logistics,North West,Enterprise,2023-12-04
+C036,Granite Trading,South,Enterprise,2023-05-27
+C037,Ironwood Pharma,North East,Mid-Market,2019-01-17
+C038,Orchard Logistics,Central,SMB,2022-11-11
+C039,Crescent Mart,North West,Enterprise,2019-04-28
+C040,Bluepeak Wholesale,North East,Mid-Market,2022-05-03
+C041,Bluepeak Supply,Central,SMB,2019-08-10
+C042,Orchard Foods,South,SMB,2019-08-14
+C043,Kestrel Mart,South,SMB,2020-11-04
+C044,Silverline Supply,South,SMB,2022-08-06
+C045,Meridian Wholesale,South,SMB,2021-11-06
+C046,Ashgrove Pharma,Central,Mid-Market,2022-09-17
+C047,Alder Supply,South,Mid-Market,2023-03-16
+C048,Granite Supply,North West,SMB,2020-09-09
+C049,Falcon Retail,South,Mid-Market,2019-11-03
+C050,Redfern Pharma,South,Mid-Market,2023-02-15
+C051,Harbor Supply,North East,Enterprise,2023-12-10
+C052,Summit Foods,Central,Mid-Market,2023-03-02
+C053,Falcon Pharma,Central,SMB,2020-05-04
+C054,Meridian Logistics,North West,Mid-Market,2023-01-08
+C055,Harbor Wholesale,North West,SMB,2021-09-30
+C056,Maple Trading,Central,SMB,2023-08-22
+C057,Cobalt Mart,North East,SMB,2021-12-16
+C058,Maple Mart,North East,SMB,2019-08-23
+C059,Maple Foods,Central,SMB,2020-07-31
+C060,Summit Supply,South,Enterprise,2022-07-11

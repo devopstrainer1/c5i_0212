@@ -1,0 +1,21 @@
+From:    Priya Raman, Finance Lead, Northgate Distribution
+To:      Analytics team
+Subject: FY26 control totals for the performance review
+Date:    10 April 2026
+
+Hi team,
+
+Below are the FY26 control totals from our general ledger close. Fiscal year FY26 runs 1 April 2025 to 31 March 2026. All amounts are in USD. Please make sure your analysis agrees to these before anything goes to the leadership team.
+
+Net revenue FY26 (after credit notes):        22,005,912.80
+Order lines (including credit-note lines):    1,159
+  of which credit-note lines (RET- IDs):      9
+Distinct sales orders (SO- IDs):              775
+
+Notes:
+1. Credit notes (returns) are already netted off the revenue figure above.
+2. Four recently onboarded customers (C061 to C064) are not yet in the customer master file. Their orders are valid and are included in the control totals. Please do not drop them; show them as a separate line if you need to.
+3. Our order export is known to repeat some lines when the nightly job is re-run. The control totals above are after removing repeated lines.
+
+Thanks,
+Priya
